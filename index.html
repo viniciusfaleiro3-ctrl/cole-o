@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minha coleção de Hot Wheels</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="hero">
+    <h1>Minha coleção de Hot Wheels</h1>
+    <p>Gerencie sua coleção premium de Hot Wheels</p>
+  </header>
+
+  <section class="stats-panel">
+
+    <div class="stat-card">
+      <h3>Total</h3>
+      <span id="totalItems">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h3>Repetidos</h3>
+      <span id="totalRepeated">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h3>Únicos</h3>
+      <span id="totalUnique">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h3>Favoritos</h3>
+      <span id="totalFavorites">0</span>
+    </div>
+
+    <div class="stat-card">
+      <h3>Troca</h3>
+      <span id="totalTrade">0</span>
+    </div>
+
+  </section>
+
+  <section class="form-section glass">
+
+    <h2> Adicionar Hot Wheels</h2>
+
+    <form id="carForm">
+
+      <div class="form-grid">
+
+        <input type="text" id="name" placeholder="Nome do Hot Wheels" required />
+
+        <input type="url" id="image" placeholder="URL da imagem" required />
+
+        <input type="text" id="category" placeholder="Categoria / Modelo" required />
+
+        <select id="rarity" required>
+          <option value="">Selecione a raridade</option>
+          <option value="Comum">Comum</option>
+          <option value="Raro">Raro</option>
+          <option value="Super Raro">Super Raro</option>
+          <option value="Limitado">Limitado</option>
+        </select>
+
+      </div>
+
+      <label class="checkbox-area">
+        <input type="checkbox" id="repeated" />
+        Item repetido
+      </label>
+
+      <button type="submit" class="btn-primary">
+         Adicionar à Coleção
+      </button>
+
+    </form>
+
+    <div id="feedback"></div>
+
+  </section>
+
+  <section class="search-section">
+
+    <input type="text" id="searchInput" placeholder=" Buscar Hot Wheels..." />
+
+    <select id="filterRarity">
+      <option value="Todos">Todas as raridades</option>
+      <option value="Comum">Comum</option>
+      <option value="Raro">Raro</option>
+      <option value="Super Raro">Super Raro</option>
+      <option value="Limitado">Limitado</option>
+    </select>
+
+  </section>
+
+  <main id="collectionContainer"></main>
+
+  <div id="imageModal" class="modal">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
